@@ -1,0 +1,21 @@
+{
+  "name": "biome-prisma-floating-promises",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "generate": "prisma generate",
+    "lint:biome": "biome lint src",
+    "lint:tseslint": "eslint src",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.10",
+    "eslint": "9.39.4",
+    "prisma": "7.10.1",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.75.0"
+  },
+  "dependencies": {
+    "@prisma/client": "7.10.1"
+  }
+}
